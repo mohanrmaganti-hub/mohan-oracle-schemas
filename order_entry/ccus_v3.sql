@@ -41,7 +41,7 @@ Rem    hyeh        08/29/02 - hyeh_mv_comschema_to_rdbms
 Rem    ahunold     07/22/02 - echo
 Rem    ahunold     07/15/02 - ahunold_versions01
 Rem    ahunold     07/15/02 - Created
-Rem
+Rem     Mohan added line for testing git merge.
 
 CREATE TABLE customers
     ( customer_id        NUMBER(6)     
